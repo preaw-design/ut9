@@ -1,0 +1,8 @@
+{
+  "name": "UniDelivery Map",
+  "description": "A logistics and location management app for delivery riders, featuring a detailed alley/zone hierarchy, admin approval workflows, and daily greetings.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
